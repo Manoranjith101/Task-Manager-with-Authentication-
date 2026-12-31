@@ -1,0 +1,51 @@
+{
+  "users": [
+    {
+      "id": "51d77d9b-85d4-466c-946a-8f95b73c52db",
+      "username": "manoranjith",
+      "passwordHash": "72ae9298b6cf16c0857653d3c43a8f74:79cf64c53867f4e54ae9eacd8b238e51a0be6ded5f6f1a0351ed5610e2e6894447b4945e1f6a3b1640feb84a40634dba6137f1cf3f2d1253357442103a727250"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "33d60f16-6ec7-4d0c-97e0-5c0b20b336e1",
+      "userId": "51d77d9b-85d4-466c-946a-8f95b73c52db",
+      "title": "hfxghjdg",
+      "description": "",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-12-31T07:01:46.548Z",
+      "updatedAt": "2026-12-31T07:01:46.548Z"
+    },
+    {
+      "id": "3c80ee17-c35e-474e-9da0-98e520be1045",
+      "userId": "51d77d9b-85d4-466c-946a-8f95b73c52db",
+      "title": "hujyj",
+      "description": "",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-12-31T07:01:52.127Z",
+      "updatedAt": "2026-12-31T07:01:52.127Z"
+    },
+    {
+      "id": "803d26b5-6138-4868-887a-4b6d513a4f8e",
+      "userId": "51d77d9b-85d4-466c-946a-8f95b73c52db",
+      "title": "jhvuhv",
+      "description": "",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-12-31T07:01:55.790Z",
+      "updatedAt": "2026-12-31T07:01:55.790Z"
+    },
+    {
+      "id": "754f469d-418f-4ded-bb17-a5281654393d",
+      "userId": "51d77d9b-85d4-466c-946a-8f95b73c52db",
+      "title": "m c cnnsdnc",
+      "description": "kjbdbbd details",
+      "priority": "medium",
+      "status": "todo",
+      "createdAt": "2026-12-31T07:02:59.479Z",
+      "updatedAt": "2026-12-31T07:02:59.479Z"
+    }
+  ]
+}
