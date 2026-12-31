@@ -1,0 +1,13 @@
+{
+  "name": "task-manager-with-authentication",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A task manager with a protected Node.js REST API",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

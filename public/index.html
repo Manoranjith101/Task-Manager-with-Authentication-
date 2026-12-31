@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111827">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <section id="auth-view" class="auth-card" aria-labelledby="app-title">
+        <p class="eyebrow">STAY ON TRACK</p>
+        <h1 id="app-title">Task Manager</h1>
+        <p class="muted">Sign in to keep your work organized.</p>
+        <div class="auth-tabs" role="tablist" aria-label="Account options">
+          <button class="tab active" id="login-tab" type="button" role="tab" aria-selected="true">Sign in</button>
+          <button class="tab" id="register-tab" type="button" role="tab" aria-selected="false">Create account</button>
+        </div>
+        <form id="auth-form">
+          <label for="username">Username</label>
+          <input id="username" name="username" autocomplete="username" minlength="3" maxlength="32" pattern="[A-Za-z0-9_]{3,32}" title="Use 3–32 letters, numbers, or underscores." required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" minlength="1" maxlength="128" required>
+          <button class="primary-button full-width" type="submit" id="auth-submit">Sign in</button>
+        </form>
+        <p id="auth-hint" class="auth-hint">Enter the username you registered with.</p>
+        <p id="auth-message" class="message" role="status"></p>
+      </section>
+
+      <section id="tasks-view" class="tasks-view" hidden>
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">YOUR WORKSPACE</p>
+            <h1>My tasks</h1>
+          </div>
+          <div class="account">
+            <span id="account-name"></span>
+            <button id="logout-button" class="quiet-button" type="button">Sign out</button>
+          </div>
+        </header>
+
+        <section class="task-panel" aria-labelledby="task-form-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">MAKE PROGRESS</p>
+              <h2 id="task-form-title">Add a task</h2>
+            </div>
+            <span class="spark" aria-hidden="true">✦</span>
+          </div>
+          <form id="task-form" class="task-form">
+            <input id="task-id" type="hidden">
+            <div class="field title-field">
+              <label for="task-title">Task</label>
+              <input id="task-title" maxlength="120" placeholder="What needs to get done?" required>
+            </div>
+            <div class="field">
+              <label for="task-priority">Priority</label>
+              <select id="task-priority">
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+                <option value="low">Low</option>
+              </select>
+            </div>
+            <div class="field description-field">
+              <label for="task-description">Details <span class="optional">(optional)</span></label>
+              <textarea id="task-description" maxlength="1000" rows="2" placeholder="Add a few details"></textarea>
+            </div>
+            <div class="form-actions">
+              <button id="cancel-edit" class="quiet-button" type="button" hidden>Cancel</button>
+              <button id="save-task" class="primary-button" type="submit">Add task</button>
+            </div>
+          </form>
+          <p id="task-message" class="message" role="status"></p>
+        </section>
+
+        <section class="list-section" aria-labelledby="list-title">
+          <div class="list-heading">
+            <div>
+              <p class="eyebrow">THE PLAN</p>
+              <h2 id="list-title">Your list <span id="task-count" class="count"></span></h2>
+            </div>
+            <label class="filter-label" for="task-filter">
+              <span class="visually-hidden">Filter tasks</span>
+              <select id="task-filter">
+                <option value="all">All tasks</option>
+                <option value="todo">To do</option>
+                <option value="done">Completed</option>
+              </select>
+            </label>
+          </div>
+          <ul id="task-list" class="task-list"></ul>
+          <p id="empty-state" class="empty-state" hidden>No tasks here yet. Add one above to get started.</p>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
